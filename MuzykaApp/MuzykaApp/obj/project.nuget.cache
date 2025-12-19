@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "dgSpecHash": "v2akeUmB8X8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\rafpt\\source\\repos\\MuzykaApp\\MuzykaApp\\MuzykaApp\\MuzykaApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\rafpt\\.nuget\\packages\\communitytoolkit.mvvm\\8.2.0\\communitytoolkit.mvvm.8.2.0.nupkg.sha512",
+    "C:\\Users\\rafpt\\.nuget\\packages\\microsoft.data.sqlite\\8.0.0\\microsoft.data.sqlite.8.0.0.nupkg.sha512",
+    "C:\\Users\\rafpt\\.nuget\\packages\\microsoft.data.sqlite.core\\8.0.0\\microsoft.data.sqlite.core.8.0.0.nupkg.sha512",
+    "C:\\Users\\rafpt\\.nuget\\packages\\sqlitepclraw.bundle_e_sqlite3\\2.1.6\\sqlitepclraw.bundle_e_sqlite3.2.1.6.nupkg.sha512",
+    "C:\\Users\\rafpt\\.nuget\\packages\\sqlitepclraw.core\\2.1.6\\sqlitepclraw.core.2.1.6.nupkg.sha512",
+    "C:\\Users\\rafpt\\.nuget\\packages\\sqlitepclraw.lib.e_sqlite3\\2.1.6\\sqlitepclraw.lib.e_sqlite3.2.1.6.nupkg.sha512",
+    "C:\\Users\\rafpt\\.nuget\\packages\\sqlitepclraw.provider.e_sqlite3\\2.1.6\\sqlitepclraw.provider.e_sqlite3.2.1.6.nupkg.sha512",
+    "C:\\Users\\rafpt\\.nuget\\packages\\system.memory\\4.5.3\\system.memory.4.5.3.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "message": "MuzykaApp depends on Microsoft.Data.Sqlite (>= 7.1.10) but Microsoft.Data.Sqlite 7.1.10 was not found. Microsoft.Data.Sqlite 8.0.0 was resolved instead.",
+      "projectPath": "C:\\Users\\rafpt\\source\\repos\\MuzykaApp\\MuzykaApp\\MuzykaApp\\MuzykaApp.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\rafpt\\source\\repos\\MuzykaApp\\MuzykaApp\\MuzykaApp\\MuzykaApp.csproj",
+      "libraryId": "Microsoft.Data.Sqlite",
+      "targetGraphs": [
+        "net9.0-windows7.0"
+      ]
+    }
+  ]
+}

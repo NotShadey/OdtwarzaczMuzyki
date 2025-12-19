@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MuzykaApp", "MuzykaApp\MuzykaApp.csproj", "{163E5F3F-AD09-44A2-B37B-D87AABD27AB8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{163E5F3F-AD09-44A2-B37B-D87AABD27AB8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{163E5F3F-AD09-44A2-B37B-D87AABD27AB8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{163E5F3F-AD09-44A2-B37B-D87AABD27AB8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{163E5F3F-AD09-44A2-B37B-D87AABD27AB8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C87CFD64-23FF-457C-82ED-FE0BE1E3C3D7}
+	EndGlobalSection
+EndGlobal
